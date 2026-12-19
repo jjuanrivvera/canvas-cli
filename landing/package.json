@@ -11,8 +11,8 @@
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.1",
-    "@playwright/test": "^1.65.1",
-    "netlify-cli": "27.20.1"
+    "@playwright/test": "^1.65.2",
+    "netlify-cli": "27.23.0"
   },
   "overrides": {
     "sharp": "^0.35.5",
